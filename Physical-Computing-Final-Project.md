@@ -4,8 +4,8 @@ Title: Heart Visuals
 
 The Heartbeat Sensor is placed directly in front of the sculpture, and one must place their finger gently on top of the heartbeat sensor to to visualize their own BPM through the LEDs and sculpture. 
 
-![](https://drive.google.com/open?id=0BwsmM94L2iHVb2lrcDdlZVdWbTQ)
-![](https://drive.google.com/open?id=0BwsmM94L2iHVcUxtU1k4dTNfcFE)
+![](https://github.com/jonsong246/PC_Jon/blob/master/FinalPic1.jpeg)
+![](https://github.com/jonsong246/PC_Jon/blob/master/FinalPic2.jpeg)
 
 Video: https://drive.google.com/open?id=0BwsmM94L2iHVYlFiTWRCRWtxdE0
 
